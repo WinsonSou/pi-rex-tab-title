@@ -1,0 +1,22 @@
+{
+  "name": "pi-rex-tab-title",
+  "version": "0.1.0",
+  "description": "Name Pi sessions and Rex tabs from the conversation using a model configured in Pi",
+  "type": "module",
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "rex"
+  ],
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.ts"
+  },
+  "pi": {
+    "extensions": [
+      "./extensions/rex-tab-title.ts"
+    ]
+  }
+}
